@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="StickerShop — реальные стикеры для ноутбука, гитары, телефона, чемодана и других вещей."
+  />
+  <title>StickerShop — реальные стикеры для ноутбука, гитары и не только</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="StickerShop">
+        <span class="logo__icon" aria-hidden="true">
+          <svg class="logo__svg" viewBox="0 0 84 84" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#d88a73" />
+                <stop offset="30%" stop-color="#e8d06a" />
+                <stop offset="58%" stop-color="#8ecdbf" />
+                <stop offset="100%" stop-color="#c7a9d5" />
+              </linearGradient>
+              <radialGradient id="paintA" cx="18%" cy="22%" r="50%">
+                <stop offset="0%" stop-color="#f5b68d" stop-opacity="0.95" />
+                <stop offset="100%" stop-color="#f5b68d" stop-opacity="0" />
+              </radialGradient>
+              <radialGradient id="paintB" cx="80%" cy="20%" r="45%">
+                <stop offset="0%" stop-color="#e4ef8b" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#e4ef8b" stop-opacity="0" />
+              </radialGradient>
+              <radialGradient id="paintC" cx="26%" cy="82%" r="44%">
+                <stop offset="0%" stop-color="#79c3c7" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#79c3c7" stop-opacity="0" />
+              </radialGradient>
+              <radialGradient id="paintD" cx="82%" cy="78%" r="48%">
+                <stop offset="0%" stop-color="#d6b3e8" stop-opacity="0.95" />
+                <stop offset="100%" stop-color="#d6b3e8" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="catFace" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f19941" />
+                <stop offset="100%" stop-color="#d7662f" />
+              </linearGradient>
+            </defs>
+
+            <rect x="0" y="0" width="84" height="84" rx="24" fill="url(#bgGrad)" />
+            <rect x="0" y="0" width="84" height="84" rx="24" fill="url(#paintA)" />
+            <rect x="0" y="0" width="84" height="84" rx="24" fill="url(#paintB)" />
+            <rect x="0" y="0" width="84" height="84" rx="24" fill="url(#paintC)" />
+            <rect x="0" y="0" width="84" height="84" rx="24" fill="url(#paintD)" />
+
+            <path d="M23 28L31 17L35 31Z" fill="url(#catFace)" />
+            <path d="M61 28L53 17L49 31Z" fill="url(#catFace)" />
+            <circle cx="42" cy="43" r="18" fill="url(#catFace)" />
+            <circle cx="35.5" cy="41.5" r="2.5" fill="#5f3828" />
+            <circle cx="48.5" cy="41.5" r="2.5" fill="#5f3828" />
+            <ellipse cx="42" cy="49.5" rx="5.6" ry="4.2" fill="#fff4e8" />
+            <path d="M42 46.8L39.7 49.3H44.3L42 46.8Z" fill="#c96f65" />
+            <path d="M39.8 52.1C40.8 53.2 41.6 53.7 42 53.7C42.4 53.7 43.2 53.2 44.2 52.1" stroke="#5f3828" stroke-width="1.7" stroke-linecap="round" fill="none" />
+            <path d="M29.5 47.2H19.8M30.6 51H20.5M54.5 47.2H64.2M53.4 51H63.5" stroke="#6f4a3b" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="logo__text">StickerShop</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="#home">Главная</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#categories">Категории</a>
+        <a href="#features">Почему мы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a
+        class="btn btn--header"
+        href="https://wa.me/77719739139?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%B8%D0%BA%D0%B5%D1%80%D1%8B."
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Заказать
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="paint paint--one"></div>
+      <div class="paint paint--two"></div>
+      <div class="paint paint--three"></div>
+      <div class="paint paint--four"></div>
+
+      <div class="hero__float hero__float--1">3D</div>
+      <div class="hero__float hero__float--2">WOW</div>
+      <div class="hero__float hero__float--3">TREND</div>
+      <div class="hero__float hero__float--4">CAT VIBE</div>
+      <div class="hero__float hero__float--5">STICK IT</div>
+
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <span class="eyebrow">реальные стикеры • для ноутбука • для гитары • для жизни</span>
+
+          <h1>Стикеры, которые делают вещи ярче и живее</h1>
+
+          <p class="hero__text">
+            Выбирай реальные стикеры для ноутбука, гитары, телефона, чемодана,
+            блокнота и всего, что хочется сделать особенным. Обычные, 3D и
+            популярные наборы — выбрал стиль и сразу написал нам в WhatsApp.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#catalog" class="btn">Смотреть каталог</a>
+            <a
+              href="https://wa.me/77719739139?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%B8%D0%BA%D0%B5%D1%80%D1%8B."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost"
+            >
+              Перейти в WhatsApp
+            </a>
+          </div>
+
+          <div class="hero__chips">
+            <span>Обычные</span>
+            <span>3D</span>
+            <span>Популярные</span>
+            <span>На подарок</span>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="slider-card">
+            <div class="slider">
+              <article class="slide is-active">
+                <div class="slide__image slide__image--one"></div>
+                <div class="slide__body">
+                  <span class="slide__label">Новая подборка</span>
+                  <h3>Стикеры для ноутбуков</h3>
+                  <p>
+                    Яркие наборы, которые превращают обычную крышку ноутбука
+                    в стильный акцент.
+                  </p>
+                </div>
+              </article>
+
+              <article class="slide">
+                <div class="slide__image slide__image--two"></div>
+                <div class="slide__body">
+                  <span class="slide__label">Тренд</span>
+                  <h3>3D и объёмные стикеры</h3>
+                  <p>
+                    Более живой эффект, который сильнее цепляет взгляд и
+                    выделяется на вещах.
+                  </p>
+                </div>
+              </article>
+
+              <article class="slide">
+                <div class="slide__image slide__image--three"></div>
+                <div class="slide__body">
+                  <span class="slide__label">Для характера</span>
+                  <h3>Стикеры для гитары</h3>
+                  <p>
+                    Дизайны для тех, кто хочет показать свой вкус и добавить
+                    вещам настроение.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div class="slider__nav">
+              <button class="slider__dot is-active" type="button" aria-label="Слайд 1"></button>
+              <button class="slider__dot" type="button" aria-label="Слайд 2"></button>
+              <button class="slider__dot" type="button" aria-label="Слайд 3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section catalog" id="catalog">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="section__label">Каталог</span>
+            <h2>Популярные наборы стикеров</h2>
+          </div>
+          <p>
+            Здесь пока базовый каталог. Потом можно добавить больше карточек,
+            фильтры и отдельные страницы для каждой категории.
+          </p>
+        </div>
+
+        <div class="catalog__grid">
+          <article class="product-card reveal">
+            <div class="product-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+                alt="Набор Sticker Mix"
+              />
+              <span class="product-card__tag tag--coral">Хит</span>
+            </div>
+            <div class="product-card__body">
+              <h3>Sticker Mix</h3>
+              <p>Яркий универсальный набор для ноутбука, блокнота и аксессуаров.</p>
+              <div class="product-card__bottom">
+                <strong>от 2 490 ₸</strong>
+                <a href="#" class="btn btn--small" data-product="Sticker Mix">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1516972810927-80185027ca84?auto=format&fit=crop&w=1200&q=80"
+                alt="Набор Anime Pack"
+              />
+              <span class="product-card__tag tag--gold">Anime</span>
+            </div>
+            <div class="product-card__body">
+              <h3>Anime Pack</h3>
+              <p>Популярные стикеры в аниме-стиле для ноутбука, гитары и чемодана.</p>
+              <div class="product-card__bottom">
+                <strong>от 2 990 ₸</strong>
+                <a href="#" class="btn btn--small" data-product="Anime Pack">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80"
+                alt="Набор Street Style"
+              />
+              <span class="product-card__tag tag--mint">Street</span>
+            </div>
+            <div class="product-card__body">
+              <h3>Street Style</h3>
+              <p>Смелые и стильные дизайны для тех, кто любит визуальный вайб.</p>
+              <div class="product-card__bottom">
+                <strong>от 2 790 ₸</strong>
+                <a href="#" class="btn btn--small" data-product="Street Style">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=80"
+                alt="Набор 3D Pop"
+              />
+              <span class="product-card__tag tag--sky">3D</span>
+            </div>
+            <div class="product-card__body">
+              <h3>3D Pop</h3>
+              <p>Объёмные стикеры, которые сильнее цепляют взгляд и выглядят эффектнее.</p>
+              <div class="product-card__bottom">
+                <strong>от 3 490 ₸</strong>
+                <a href="#" class="btn btn--small" data-product="3D Pop">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+                alt="Набор Gamer Pack"
+              />
+              <span class="product-card__tag tag--lavender">Game</span>
+            </div>
+            <div class="product-card__body">
+              <h3>Gamer Pack</h3>
+              <p>Наборы для игровых сетапов, ПК, консолей и рабочего пространства.</p>
+              <div class="product-card__bottom">
+                <strong>от 2 690 ₸</strong>
+                <a href="#" class="btn btn--small" data-product="Gamer Pack">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80"
+                alt="Набор Custom Box"
+              />
+              <span class="product-card__tag tag--slate">Custom</span>
+            </div>
+            <div class="product-card__body">
+              <h3>Custom Box</h3>
+              <p>Набор для тех, кто хочет собрать свой микс из любимых дизайнов.</p>
+              <div class="product-card__bottom">
+                <strong>от 3 990 ₸</strong>
+                <a href="#" class="btn btn--small" data-product="Custom Box">Заказать</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories" id="categories">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <span class="section__label">Категории</span>
+          <h2>Выбери настроение</h2>
+          <p>
+            Эти категории пока остаются базовыми. Потом можно сделать так, чтобы
+            пользователь заходил внутрь категории и смотрел все варианты.
+          </p>
+        </div>
+
+        <div class="categories__grid">
+          <article class="category-card reveal">
+            <div class="floating-icon icon--coral">🔥</div>
+            <h3>Популярные</h3>
+            <p>Самые заказываемые дизайны, которые нравятся большинству.</p>
+          </article>
+
+          <article class="category-card reveal">
+            <div class="floating-icon icon--gold">✨</div>
+            <h3>3D</h3>
+            <p>Объёмные варианты с более заметным и живым эффектом.</p>
+          </article>
+
+          <article class="category-card reveal">
+            <div class="floating-icon icon--mint">🎸</div>
+            <h3>Для гитары</h3>
+            <p>Подборки для музыкальных инструментов и индивидуального стиля.</p>
+          </article>
+
+          <article class="category-card reveal">
+            <div class="floating-icon icon--sky">💻</div>
+            <h3>Для ноутбука</h3>
+            <p>Наборы для крышки, корпуса и всего, что хочется выделить.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="section__label">Почему мы</span>
+            <h2>Почему наши стикеры нравятся покупателям</h2>
+          </div>
+          <p>
+            Здесь собраны преимущества, которые реально важны человеку перед заказом:
+            внешний вид, качество, удобство выбора и быстрый путь покупки.
+          </p>
+        </div>
+
+        <div class="features__grid">
+          <article class="feature-card reveal">
+            <div class="floating-icon icon--coral">🎨</div>
+            <h3>Яркая печать</h3>
+            <p>Цвета выглядят насыщенно и красиво смотрятся на разных поверхностях.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="floating-icon icon--gold">🧲</div>
+            <h3>Хорошо держатся</h3>
+            <p>Стикеры подходят для ноутбуков, гитар, чемоданов, телефонов и аксессуаров.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="floating-icon icon--mint">📦</div>
+            <h3>Много вариантов</h3>
+            <p>Есть обычные, 3D и трендовые наборы под разный вкус и настроение.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="floating-icon icon--lavender">🎁</div>
+            <h3>Подходит на подарок</h3>
+            <p>Такой набор приятно купить себе, друзьям и просто для обновления вайба.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="section__label">Отзывы</span>
+            <h2>Что говорят покупатели</h2>
+          </div>
+          <p>
+            Отзывы помогают быстро почувствовать атмосферу бренда и понять,
+            чего ждать от заказа.
+          </p>
+        </div>
+
+        <div class="reviews__grid">
+          <article class="review-card reveal">
+            <span class="review-card__mark">“</span>
+            <p>
+              Брал набор для ноутбука и чемодана. Смотрится очень живо,
+              цвета прям радуют глаз.
+            </p>
+            <div class="review-card__user">
+              <strong>Алихан</strong>
+              <span>Покупатель</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <span class="review-card__mark">“</span>
+            <p>
+              Заказал стикеры для гитары. Очень понравилось, что можно быстро
+              выбрать и сразу написать в WhatsApp.
+            </p>
+            <div class="review-card__user">
+              <strong>Мади</strong>
+              <span>Покупатель</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <span class="review-card__mark">“</span>
+            <p>
+              3D варианты вообще супер. Выглядят интереснее обычных и реально
+              выделяются на вещах.
+            </p>
+            <div class="review-card__user">
+              <strong>Диана</strong>
+              <span>Покупатель</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="container">
+        <div class="cta__box reveal">
+          <span class="section__label">Заказ</span>
+          <h2>Выбери понравившийся набор и напиши нам напрямую</h2>
+          <p>
+            Самый быстрый путь покупки: пользователь выбирает стикеры, нажимает кнопку
+            и сразу переходит в WhatsApp для оформления заказа.
+          </p>
+
+          <div class="cta__actions">
+            <a
+              class="btn"
+              href="https://wa.me/77719739139?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%B8%D0%BA%D0%B5%D1%80%D1%8B."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Перейти в WhatsApp
+            </a>
+            <a class="btn btn--ghost" href="mailto:bekzat.kalimov@mail.ru">
+              Написать на почту
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#top" class="logo logo--footer">
+          <span class="logo__icon" aria-hidden="true">
+            <svg class="logo__svg" viewBox="0 0 84 84" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="bgGradFooter" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#d88a73" />
+                  <stop offset="30%" stop-color="#e8d06a" />
+                  <stop offset="58%" stop-color="#8ecdbf" />
+                  <stop offset="100%" stop-color="#c7a9d5" />
+                </linearGradient>
+                <radialGradient id="paintAFooter" cx="18%" cy="22%" r="50%">
+                  <stop offset="0%" stop-color="#f5b68d" stop-opacity="0.95" />
+                  <stop offset="100%" stop-color="#f5b68d" stop-opacity="0" />
+                </radialGradient>
+                <radialGradient id="paintBFooter" cx="80%" cy="20%" r="45%">
+                  <stop offset="0%" stop-color="#e4ef8b" stop-opacity="0.9" />
+                  <stop offset="100%" stop-color="#e4ef8b" stop-opacity="0" />
+                </radialGradient>
+                <radialGradient id="paintCFooter" cx="26%" cy="82%" r="44%">
+                  <stop offset="0%" stop-color="#79c3c7" stop-opacity="0.9" />
+                  <stop offset="100%" stop-color="#79c3c7" stop-opacity="0" />
+                </radialGradient>
+                <radialGradient id="paintDFooter" cx="82%" cy="78%" r="48%">
+                  <stop offset="0%" stop-color="#d6b3e8" stop-opacity="0.95" />
+                  <stop offset="100%" stop-color="#d6b3e8" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="catFaceFooter" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#f19941" />
+                  <stop offset="100%" stop-color="#d7662f" />
+                </linearGradient>
+              </defs>
+
+              <rect x="0" y="0" width="84" height="84" rx="24" fill="url(#bgGradFooter)" />
+              <rect x="0" y="0" width="84" height="84" rx="24" fill="url(#paintAFooter)" />
+              <rect x="0" y="0" width="84" height="84" rx="24" fill="url(#paintBFooter)" />
+              <rect x="0" y="0" width="84" height="84" rx="24" fill="url(#paintCFooter)" />
+              <rect x="0" y="0" width="84" height="84" rx="24" fill="url(#paintDFooter)" />
+              <path d="M23 28L31 17L35 31Z" fill="url(#catFaceFooter)" />
+              <path d="M61 28L53 17L49 31Z" fill="url(#catFaceFooter)" />
+              <circle cx="42" cy="43" r="18" fill="url(#catFaceFooter)" />
+              <circle cx="35.5" cy="41.5" r="2.5" fill="#5f3828" />
+              <circle cx="48.5" cy="41.5" r="2.5" fill="#5f3828" />
+              <ellipse cx="42" cy="49.5" rx="5.6" ry="4.2" fill="#fff4e8" />
+              <path d="M42 46.8L39.7 49.3H44.3L42 46.8Z" fill="#c96f65" />
+              <path d="M39.8 52.1C40.8 53.2 41.6 53.7 42 53.7C42.4 53.7 43.2 53.2 44.2 52.1" stroke="#5f3828" stroke-width="1.7" stroke-linecap="round" fill="none" />
+            </svg>
+          </span>
+          <span class="logo__text">StickerShop</span>
+        </a>
+        <p>
+          Реальные стикеры для ноутбуков, гитар, телефонов, чемоданов и всех вещей,
+          которым хочется добавить характера.
+        </p>
+      </div>
+
+      <div class="footer__column">
+        <h3>Контакты</h3>
+        <a href="https://wa.me/77719739139" target="_blank" rel="noopener noreferrer">
+          WhatsApp: +7 771 973 91 39
+        </a>
+        <a href="mailto:bekzat.kalimov@mail.ru">bekzat.kalimov@mail.ru</a>
+      </div>
+
+      <div class="footer__column">
+        <h3>Навигация</h3>
+        <a href="#catalog">Каталог</a>
+        <a href="#categories">Категории</a>
+        <a href="#features">Почему мы</a>
+        <a href="#reviews">Отзывы</a>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2025 StickerShop. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
